@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &-7288624355107149212
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: z__GradientRampTex{"mode":0,"colorKeys":[{"color":{"r":0.03292489051818848,"g":1.0,"b":0.0,"a":1.0},"time":0.22941939532756806},{"color":{"r":0.25471699237823489,"g":0.25471699237823489,"b":0.25471699237823489,"a":1.0},"time":0.9970549941062927}],"alphaKeys":[{"alpha":1.0,"time":0.0},{"alpha":1.0,"time":1.0}]}
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_ForcedFallbackFormat: 4
+  m_DownscaleFallback: 0
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 2
+  m_Width: 256
+  m_Height: 1
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 5
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMasterTextureLimit: 0
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff08ff00ff09ff00ff09fe00ff09fd01ff09fc01ff0afb01ff0afa02ff0af902ff0bf802ff0bf703ff0bf603ff0bf503ff0cf404ff0cf304ff0cf204ff0df105ff0df005ff0def05ff0dee06ff0eed06ff0eec06ff0eeb07ff0fea07ff0fe907ff0fe808ff0fe708ff10e608ff10e509ff10e409ff11e309ff11e20aff11e10aff11e00aff12df0bff12de0bff12de0bff13dd0cff13dc0cff13db0cff14da0dff14d90dff14d80dff14d70eff15d60eff15d50eff15d40fff16d30fff16d20fff16d110ff16d010ff17cf10ff17ce11ff17cd11ff18cc11ff18cb12ff18ca12ff18c912ff19c813ff19c713ff19c613ff1ac514ff1ac414ff1ac314ff1ac215ff1bc115ff1bc015ff1bbf16ff1cbe16ff1cbd16ff1cbc17ff1cbc17ff1dbb17ff1dba18ff1db918ff1eb818ff1eb719ff1eb619ff1eb519ff1fb41aff1fb31aff1fb21aff20b11bff20b01bff20af1bff21ae1cff21ad1cff21ac1cff21ab1dff22aa1dff22a91dff22a81eff23a71eff23a61eff23a51fff23a41fff24a31fff24a220ff24a120ff25a020ff259f21ff259e21ff259d21ff269c22ff269b22ff269b22ff279a23ff279923ff279823ff279724ff289624ff289524ff289425ff299325ff299225ff299126ff299026ff2a8f26ff2a8e27ff2a8d27ff2b8c27ff2b8b28ff2b8a28ff2c8928ff2c8829ff2c8729ff2c8629ff2d852aff2d842aff2d832aff2e822bff2e812bff2e802bff2e7f2cff2f7e2cff2f7d2cff2f7c2dff307b2dff307a2dff307a2eff30792eff31782eff31772fff31762fff32752fff327430ff327330ff327230ff337131ff337031ff336f31ff346e32ff346d32ff346c32ff346b33ff356a33ff356933ff356834ff366734ff366634ff366535ff366435ff376335ff376236ff376136ff386036ff385f37ff385e37ff395d37ff395c38ff395b38ff395a38ff3a5939ff3a5839ff3a5839ff3b573aff3b563aff3b553aff3b543bff3c533bff3c523bff3c513cff3d503cff3d4f3cff3d4e3dff3d4d3dff3e4c3dff3e4b3eff3e4a3eff3f493eff3f483fff3f473fff3f463fff404540ff404440ff404340ff414241ff414141ff414141
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FriendlyFlag
+  m_Shader: {fileID: 4800000, guid: 2a230514c860643f69b6a4d1871d3825, type: 3}
+  m_ShaderKeywords: DR_OUTLINE_ON _DETAILMAPBLENDINGMODE_MULTIPLY _METALLICGLOSSMAP
+    _TEXTUREBLENDINGMODE_MULTIPLY
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BakedGIRamp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GradientRamp:
+        m_Texture: {fileID: -7288624355107149212}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 04c6b7d5172baa34aa7cee4a1cd63c44, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 2800000, guid: fef3fa6b6ddb3524eabcbaee6ebac8ca, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _AlphaClip: 0
+    - _Blend: 0
+    - _BumpScale: 1
+    - _CameraDistanceImpact: 0.5
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailMapBlendingMode: 0
+    - _DetailMapImpact: 0
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _FlatRimEdgeSmoothness: 0.5
+    - _FlatRimLightAlign: 0
+    - _FlatRimSize: 0.5
+    - _FlatSpecularEdgeSmoothness: 0
+    - _FlatSpecularSize: 0.1
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _GradientAngle: 0
+    - _GradientCenterX: 0
+    - _GradientCenterY: 0
+    - _GradientEnabled: 0
+    - _GradientSize: 10
+    - _LightContribution: 0.442
+    - _LightmapDirectionPitch: 0
+    - _LightmapDirectionYaw: 0
+    - _Metallic: 0
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _OutlineDepthOffset: 0
+    - _OutlineEnabled: 1
+    - _OutlineScale: 1
+    - _OutlineWidth: 1
+    - _OverrideBakedGi: 0
+    - _OverrideLightAttenuation: 0
+    - _OverrideLightmapDir: 0
+    - _Parallax: 0.02
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _RimEnabled: 0
+    - _SelfShadingSize: 0.266
+    - _SmoothnessTextureChannel: 0
+    - _SpecularEnabled: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _Surface: 0
+    - _TextureBlendingMode: 0
+    - _TextureImpact: 0
+    - _UVSec: 0
+    - _UnityShadowOcclusion: 0
+    - _VertexColorsEnabled: 0
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _ColorGradient: {r: 0.5566038, g: 0.5566038, b: 0.5566038, a: 0.85056}
+    - _DetailMapColor: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FlatRimColor: {r: 0.85023, g: 0.85034, b: 0.85045, a: 0.85056}
+    - _FlatSpecularColor: {r: 0.85023, g: 0.85034, b: 0.85045, a: 0.85056}
+    - _LightAttenuation: {r: 0, g: 1, b: 0, a: 0}
+    - _LightmapDirection: {r: 0, g: 1, b: 0, a: 0}
+    - _OutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ShadowColor: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []

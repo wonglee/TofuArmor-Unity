@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &-6797871642037592920
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: z__GradientTex{"mode":0,"colorKeys":[{"color":{"r":0.9450980424880981,"g":0.39753904938697817,"b":0.29803919792175295,"a":1.0},"time":0.0},{"color":{"r":0.9338645935058594,"g":0.5885553956031799,"b":0.3092447817325592,"a":1.0},"time":0.4441138207912445},{"color":{"r":0.3085366189479828,"g":0.5510200262069702,"b":0.9330224990844727,"a":1.0},"time":1.0}],"alphaKeys":[{"alpha":1.0,"time":0.0},{"alpha":1.0,"time":1.0}]}
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_ForcedFallbackFormat: 4
+  m_DownscaleFallback: 0
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 2
+  m_Width: 1024
+  m_Height: 1
+  m_CompleteImageSize: 4096
+  m_MipsStripped: 0
+  m_TextureFormat: 5
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMasterTextureLimit: 0
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 4096
+  _typelessdata: fff1654cfff1654cfff1664cfff1664cfff1664cfff1664cfff1664cfff1664cfff1664cfff1664cfff1664cfff1674cfff1674cfff1674cfff1674cfff1674cfff1674cfff1674cfff1674cfff1674cfff1684cfff1684cfff1684cfff1684cfff1684cfff1684cfff1684cfff1684cfff1684cfff1684cfff1694cfff1694cfff1694cfff1694cfff1694cfff1694cfff1694cfff1694cfff1694cfff16a4cfff16a4cfff16a4cfff16a4cfff16a4cfff16a4cfff16a4cfff16a4cfff16a4cfff16b4cfff16b4cfff16b4cfff16b4cfff16b4cfff16b4cfff16b4cfff16b4cfff16b4cfff16b4cfff16c4cfff16c4cfff16c4cfff16c4cfff16c4cfff16c4cfff16c4cfff16c4cfff16c4cfff16d4cfff16d4cfff16d4cfff16d4cfff16d4cfff16d4cfff16d4cfff16d4cfff16d4cfff16e4cfff16e4cfff16e4cfff16e4cfff06e4dfff06e4dfff06e4dfff06e4dfff06e4dfff06e4dfff06f4dfff06f4dfff06f4dfff06f4dfff06f4dfff06f4dfff06f4dfff06f4dfff06f4dfff0704dfff0704dfff0704dfff0704dfff0704dfff0704dfff0704dfff0704dfff0704dfff0714dfff0714dfff0714dfff0714dfff0714dfff0714dfff0714dfff0714dfff0714dfff0714dfff0724dfff0724dfff0724dfff0724dfff0724dfff0724dfff0724dfff0724dfff0724dfff0734dfff0734dfff0734dfff0734dfff0734dfff0734dfff0734dfff0734dfff0734dfff0744dfff0744dfff0744dfff0744dfff0744dfff0744dfff0744dfff0744dfff0744dfff0744dfff0754dfff0754dfff0754dfff0754dfff0754dfff0754dfff0754dfff0754dfff0754dfff0764dfff0764dfff0764dfff0764dfff0764dfff0764dfff0764dfff0764dfff0764dfff0774dfff0774dfff0774dfff0774dfff0774dfff0774dfff0774dfff0774dfff0774dfff0774dfff0784dfff0784dfff0784dfff0784dfff0784dfff0784dfff0784dfff0784dfff0784dfff0794dfff0794dfff0794dfff0794dfff0794dfff0794dfff0794dfff0794dfff0794dfff07a4dfff07a4dfff07a4dfff07a4dfff07a4dfff07a4dfff07a4dfff07a4dfff07a4dfff07a4dfff07b4dfff07b4dfff07b4dfff07b4dfff07b4dfff07b4dfff07b4dfff07b4dfff07b4dfff07c4dfff07c4dfff07c4dfff07c4dfff07c4dfff07c4dfff07c4dfff07c4dfff07c4dfff07d4dfff07d4dfff07d4dfff07d4dfff07d4dfff07d4dfff07d4dfff07d4dfff07d4dfff07d4dfff07e4dfff07e4dfff07e4dfff07e4dfff07e4dfff07e4dfff07e4dfff07e4dfff07e4dfff07f4dfff07f4dfff07f4dffef7f4dffef7f4effef7f4effef7f4effef7f4effef7f4effef804effef804effef804effef804effef804effef804effef804effef804effef804effef804effef814effef814effef814effef814effef814effef814effef814effef814effef814effef824effef824effef824effef824effef824effef824effef824effef824effef824effef834effef834effef834effef834effef834effef834effef834effef834effef834effef834effef844effef844effef844effef844effef844effef844effef844effef844effef844effef854effef854effef854effef854effef854effef854effef854effef854effef854effef864effef864effef864effef864effef864effef864effef864effef864effef864effef874effef874effef874effef874effef874effef874effef874effef874effef874effef874effef884effef884effef884effef884effef884effef884effef884effef884effef884effef894effef894effef894effef894effef894effef894effef894effef894effef894effef8a4effef8a4effef8a4effef8a4effef8a4effef8a4effef8a4effef8a4effef8a4effef8a4effef8b4effef8b4effef8b4effef8b4effef8b4effef8b4effef8b4effef8b4effef8b4effef8c4effef8c4effef8c4effef8c4effef8c4effef8c4effef8c4effef8c4effef8c4effef8d4effef8d4effef8d4effef8d4effef8d4effef8d4effef8d4effef8d4effef8d4effef8d4effef8e4effef8e4effef8e4effef8e4effef8e4effef8e4effef8e4effef8e4effef8e4effef8f4effef8f4effef8f4effef8f4effef8f4effef8f4effef8f4effef8f4effef8f4effef904effef904effef904effef904effee904effee904fffee904fffee904fffee904fffee904fffee914fffee914fffee914fffee914fffee914fffee914fffee914fffee914fffee914fffee924fffee924fffee924fffee924fffee924fffee924fffee924fffee924fffee924fffee934fffee934fffee934fffee934fffee934fffee934fffee934fffee934fffee934fffee934fffee944fffee944fffee944fffee944fffee944fffee944fffee944fffee944fffee944fffee954fffee954fffee954fffee954fffee954fffee954fffee954fffee954fffee954fffee964fffee964fffee964fffee964fffee964fffee964fffee964fffee964fffed9650ffed9650ffed9650ffed9650ffec9651ffec9651ffec9651ffeb9652ffeb9652ffeb9652ffeb9652ffea9653ffea9653ffea9653ffe99654ffe99654ffe99654ffe99654ffe89655ffe89655ffe89655ffe79655ffe79656ffe79656ffe79656ffe69657ffe69657ffe69657ffe69657ffe59658ffe59658ffe59658ffe49559ffe49559ffe49559ffe49559ffe3955affe3955affe3955affe2955bffe2955bffe2955bffe2955bffe1955cffe1955cffe1955cffe0955cffe0955dffe0955dffe0955dffdf955effdf955effdf955effdf955effde955fffde955fffde955fffdd9560ffdd9560ffdd9560ffdd9560ffdc9561ffdc9561ffdc9561ffdb9562ffdb9562ffdb9562ffdb9562ffda9563ffda9563ffda9563ffd99563ffd99564ffd99564ffd99564ffd89565ffd89565ffd89565ffd89565ffd79566ffd79566ffd79566ffd69567ffd69567ffd69567ffd69567ffd59568ffd59568ffd59568ffd49568ffd49569ffd49569ffd49469ffd3946affd3946affd3946affd2946affd2946bffd2946bffd2946bffd1946cffd1946cffd1946cffd1946cffd0946dffd0946dffd0946dffcf946effcf946effcf946effcf946effce946fffce946fffce946fffcd946fffcd9470ffcd9470ffcd9470ffcc9471ffcc9471ffcc9471ffcb9471ffcb9472ffcb9472ffcb9472ffca9473ffca9473ffca9473ffc99473ffc99474ffc99474ffc99474ffc89475ffc89475ffc89475ffc89475ffc79476ffc79476ffc79476ffc69476ffc69477ffc69477ffc69477ffc59478ffc59478ffc59478ffc49478ffc49479ffc49479ffc49479ffc3947affc3937affc3937affc2937affc2937bffc2937bffc2937bffc1937cffc1937cffc1937cffc1937cffc0937dffc0937dffc0937dffbf937dffbf937effbf937effbf937effbe937fffbe937fffbe937fffbd937fffbd9380ffbd9380ffbd9380ffbc9381ffbc9381ffbc9381ffbb9381ffbb9382ffbb9382ffbb9382ffba9383ffba9383ffba9383ffba9383ffb99384ffb99384ffb99384ffb89384ffb89385ffb89385ffb89385ffb79386ffb79386ffb79386ffb69386ffb69387ffb69387ffb69387ffb59388ffb59388ffb59388ffb49388ffb49389ffb49389ffb49389ffb3938affb3938affb3938affb3938affb2928bffb2928bffb2928bffb1928bffb1928cffb1928cffb1928cffb0928dffb0928dffb0928dffaf928dffaf928effaf928effaf928effae928fffae928fffae928fffad928fffad9290ffad9290ffad9290ffac9290ffac9291ffac9291ffab9291ffab9292ffab9292ffab9292ffaa9292ffaa9293ffaa9293ffaa9293ffa99294ffa99294ffa99294ffa89294ffa89295ffa89295ffa89295ffa79296ffa79296ffa79296ffa69296ffa69297ffa69297ffa69297ffa59297ffa59298ffa59298ffa49298ffa49299ffa49299ffa49299ffa39299ffa3929affa3929affa3929affa2929bffa2929bffa2919bffa1919bffa1919cffa1919cffa1919cffa0919dffa0919dffa0919dff9f919dff9f919eff9f919eff9f919eff9e919eff9e919fff9e919fff9d919fff9d91a0ff9d91a0ff9d91a0ff9c91a0ff9c91a1ff9c91a1ff9c91a1ff9b91a2ff9b91a2ff9b91a2ff9a91a2ff9a91a3ff9a91a3ff9a91a3ff9991a4ff9991a4ff9991a4ff9891a4ff9891a5ff9891a5ff9891a5ff9791a5ff9791a6ff9791a6ff9691a6ff9691a7ff9691a7ff9691a7ff9591a7ff9591a8ff9591a8ff9491a8ff9491a9ff9491a9ff9491a9ff9391a9ff9391aaff9391aaff9391aaff9291abff9291abff9291abff9191abff9190acff9190acff9190acff9090acff9090adff9090adff8f90adff8f90aeff8f90aeff8f90aeff8e90aeff8e90afff8e90afff8d90afff8d90b0ff8d90b0ff8d90b0ff8c90b0ff8c90b1ff8c90b1ff8c90b1ff8b90b2ff8b90b2ff8b90b2ff8a90b2ff8a90b3ff8a90b3ff8a90b3ff8990b3ff8990b4ff8990b4ff8890b4ff8890b5ff8890b5ff8890b5ff8790b5ff8790b6ff8790b6ff8690b6ff8690b7ff8690b7ff8690b7ff8590b7ff8590b8ff8590b8ff8590b8ff8490b8ff8490b9ff8490b9ff8390b9ff8390baff8390baff8390baff8290baff8290bbff8290bbff8190bbff8190bcff8190bcff8190bcff808fbcff808fbdff808fbdff7f8fbdff7f8fbeff7f8fbeff7f8fbeff7e8fbeff7e8fbfff7e8fbfff7e8fbfff7d8fbfff7d8fc0ff7d8fc0ff7c8fc0ff7c8fc1ff7c8fc1ff7c8fc1ff7b8fc1ff7b8fc2ff7b8fc2ff7a8fc2ff7a8fc3ff7a8fc3ff7a8fc3ff798fc3ff798fc4ff798fc4ff788fc4ff788fc5ff788fc5ff788fc5ff778fc5ff778fc6ff778fc6ff768fc6ff768fc6ff768fc7ff768fc7ff758fc7ff758fc8ff758fc8ff758fc8ff748fc8ff748fc9ff748fc9ff738fc9ff738fcaff738fcaff738fcaff728fcaff728fcbff728fcbff718fcbff718fccff718fccff718fccff708fccff708fcdff708ecdff6f8ecdff6f8ecdff6f8eceff6f8eceff6e8eceff6e8ecfff6e8ecfff6e8ecfff6d8ecfff6d8ed0ff6d8ed0ff6c8ed0ff6c8ed1ff6c8ed1ff6c8ed1ff6b8ed1ff6b8ed2ff6b8ed2ff6a8ed2ff6a8ed3ff6a8ed3ff6a8ed3ff698ed3ff698ed4ff698ed4ff688ed4ff688ed4ff688ed5ff688ed5ff678ed5ff678ed6ff678ed6ff678ed6ff668ed6ff668ed7ff668ed7ff658ed7ff658ed8ff658ed8ff658ed8ff648ed8ff648ed9ff648ed9ff638ed9ff638edaff638edaff638edaff628edaff628edbff628edbff618edbff618edbff618edcff618edcff608edcff608eddff608eddff608eddff5f8eddff5f8ddeff5f8ddeff5e8ddeff5e8ddfff5e8ddfff5e8ddfff5d8ddfff5d8de0ff5d8de0ff5c8de0ff5c8de0ff5c8de1ff5c8de1ff5b8de1ff5b8de2ff5b8de2ff5a8de2ff5a8de2ff5a8de3ff5a8de3ff598de3ff598de4ff598de4ff588de4ff588de4ff588de5ff588de5ff578de5ff578de6ff578de6ff578de6ff568de6ff568de7ff568de7ff558de7ff558de7ff558de8ff558de8ff548de8ff548de9ff548de9ff538de9ff538de9ff538deaff538deaff528deaff528debff528debff518debff518debff518decff518decff508decff508dedff508dedff508dedff4f8dedff4f8deeff4f8dee
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Desert_Skybox
+  m_Shader: {fileID: 4800000, guid: e32cae2a5bbfb41888ef2ba8391ababa, type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Gradient:
+        m_Texture: {fileID: -6797871642037592920}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _AlphaClip: 0
+    - _Blend: 0
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DirectionPitch: 0
+    - _DirectionYaw: 0
+    - _DstBlend: 0
+    - _EnvironmentReflections: 1
+    - _Exponent: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Intensity: 1
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+--- !u!114 &5646656855817243357
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 4
